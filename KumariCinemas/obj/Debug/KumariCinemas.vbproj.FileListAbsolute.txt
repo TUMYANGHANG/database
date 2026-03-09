@@ -1,0 +1,4 @@
+E:\kumaricinemas\KumariCinemas\obj\Debug\KumariCinemas.vbproj.AssemblyReference.cache
+E:\kumaricinemas\KumariCinemas\obj\Debug\KumariCinemas.Resources.resources
+E:\kumaricinemas\KumariCinemas\obj\Debug\KumariCinemas.vbproj.GenerateResource.cache
+E:\kumaricinemas\KumariCinemas\obj\Debug\KumariCinemas.vbproj.CoreCompileInputs.cache
